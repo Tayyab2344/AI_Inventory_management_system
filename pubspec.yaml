@@ -1,0 +1,53 @@
+name: inventory_management
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase Core + Firestore (Auth temporarily disabled for web compatibility)
+  firebase_core: ^2.24.2
+  cloud_firestore: ^4.13.6
+  # firebase_auth: ^4.15.3  # Temporarily disabled due to web compatibility issues
+
+  # Image Picker
+  image_picker: ^1.0.7
+
+  # HTTP for OpenRouter/Replicate API
+  http: ^1.2.1
+
+  # State Management
+  provider: ^6.1.2
+
+  # Charts and Graphs
+  fl_chart: ^0.68.0
+  syncfusion_flutter_charts: ^26.2.14
+
+  # Animations and UI
+  animated_text_kit: ^4.2.2
+  shimmer: ^3.0.0
+  lottie: ^3.1.2
+
+  # iOS-style icons
+  cupertino_icons: ^1.0.8
+
+  # PDF Generation
+  pdf: ^3.10.7
+  printing: ^5.12.0
+  path_provider: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
